@@ -1,0 +1,75 @@
+#include <stdio.h>
+
+int main () {
+char estado [10];
+char codigoCarta [10]; // cep
+char Cidade [10];
+float populacao ; // tanto de populaçao
+float KM; // tamanho do estado 
+float PIB;
+int Turismo;
+
+char estado1 [10];
+char codigoCarta1 [10]; // cep
+char Cidade1 [10];
+float populacao1 ; // tanto de populaçao
+float KM1; // tamanho do estado 
+float PIB1;
+int Turismo1;
+
+printf ("Digite o estado (Carta1) :  \n"); 
+scanf("%s",&estado);
+printf ("Digite o estado (Carta2) :  \n"); 
+scanf("%s",&estado1);
+
+printf("Digite seu CEP (Carta1):\n"); 
+scanf ("%s" , codigoCarta);
+printf("Digite seu CEP (Carta2) :\n"); 
+scanf ("%s" , codigoCarta1);
+
+printf("Digite sua cidade (Carta1): \n");
+scanf ("%s", &Cidade);
+printf("Digite sua cidade (Carta2): \n");
+scanf ("%s", &Cidade1);
+
+printf("Digite a quantidade de populaçao (Carta1): \n");
+scanf ("%f", &populacao);
+printf("Digite a quantidade de populaçao (Carta2): \n");
+scanf ("%f", &populacao1);
+
+printf("Digite o tamanho da area da cidade em km² (Carta1): \n");
+scanf("%f", &KM);
+printf("Digite o tamanho da area da cidade em km² (Carta2): \n");
+scanf("%f", &KM1);
+
+printf("Digite a taxa de mortalidade (Carta1): \n");
+scanf ("%f", &PIB);
+printf("Digite a taxa de mortalidade(Carta2): \n");
+scanf ("%f", &PIB1);
+
+printf("Digite quantos pontos turisticos (Carta1):\n");
+scanf ("%d", &Turismo);
+printf("Digite quantos pontos turisticos (Carta2):\n");
+scanf ("%d", &Turismo1);
+//carta 1
+printf("CARTA 1\n \n");
+printf("Seu estado e: %s \n" , estado);
+printf("CEP digitado: %s  \n ", codigoCarta);
+printf("Sua cidade e:  %s \n ", Cidade); 
+printf("Quantidade da populaçao e: %.2f  \n ", populacao);
+printf("Tamanho da cidade em KM e (com ponto flutuante): %.2f \n", KM);
+printf("Taxa de mortalidade e: %.2f \n ", PIB);
+printf("Total de pontos turisticos: %d \n ", Turismo); 
+//carta2
+printf("CARTA 2\n \n");
+printf("Seu estado e: %s \n" , estado1);
+printf("CEP digitado: %s  \n ", codigoCarta1);
+printf("Sua cidade e (apneas uma palavra ):  %s \n ", Cidade1); 
+printf("Quantidade da populaçao e: %.f  \n ", populacao1);
+printf("Tamanho da cidade em KM e (com ponto flutuante): %.2f \n", KM1);
+printf("Taxa de mortalidade e: %.2f \n ", PIB1);
+printf("Total de pontos turisticos: %d \n ", Turismo1); 
+
+return 0;
+
+}
